@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Лена — 6 месяцев</title>
+<meta name="description" content="Полгода вместе: 11.06.2026 — 11.12.2026">
+<meta name="theme-color" content="#FBF8F5">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230F5D48' d='M16 27.5C10 23 3 18.4 3 11.9 3 8 6 5 9.5 5c2.6 0 5 1.5 6.5 3.7C17.5 6.5 19.9 5 22.5 5 26 5 29 8 29 11.9c0 6.5-7 11.1-13 15.6z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero__img" src="photos/06-28-sea.jpg" alt="">
+  <div class="hero__inner">
+    <p class="eyebrow eyebrow--light">11.06.2026 — 11.12.2026</p>
+    <h1 class="hero__title">6&nbsp;месяцев</h1>
+    <p class="hero__names">Лена <span class="amp">&amp;</span> Никита</p>
+    <div class="timer" id="timer">
+      <div class="timer__cell"><b data-t="d">0</b><span data-l="d">дней</span></div>
+      <div class="timer__cell"><b data-t="h">0</b><span data-l="h">часов</span></div>
+      <div class="timer__cell"><b data-t="m">0</b><span data-l="m">минут</span></div>
+      <div class="timer__cell"><b data-t="s">0</b><span data-l="s">секунд</span></div>
+    </div>
+    <p class="hero__note">вместе с 11 июня · знакомы с 27 марта</p>
+  </div>
+  <a class="hero__scroll" href="#story">наша история<span>↓</span></a>
+</header>
+
+<main>
+
+<section class="sec" id="story">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">01 · история</p>
+      <h2>Как всё было</h2>
+      <p class="lead">Семнадцать дат, из которых получилось полгода.</p>
+    </div>
+    <div class="tl" id="timeline"></div>
+  </div>
+</section>
+
+<section class="sec sec--rose" id="gallery">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">02 · галерея</p>
+      <h2>Без дат, просто мы</h2>
+      <p class="lead">Кадры, которые не влезли в календарь, но влезли в сердце.</p>
+    </div>
+    <div class="gal" id="gallery-grid"></div>
+  </div>
+</section>
+
+<section class="sec" id="letters">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">03 · письма</p>
+      <h2>Открывай, когда нужно</h2>
+      <p class="lead">Четыре конверта. Каждый — на свой случай.</p>
+    </div>
+    <div class="letters" id="letters-list"></div>
+  </div>
+</section>
+
+<section class="sec sec--rose" id="coupons">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">04 · купоны</p>
+      <h2>Купоны на свидания</h2>
+      <p class="lead">Нажми «активировать» — и я обязан выполнить. Без отговорок.</p>
+    </div>
+    <div class="coupons" id="coupons-list"></div>
+  </div>
+</section>
+
+<section class="sec" id="quiz">
+  <div class="wrap wrap--narrow">
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">05 · викторина</p>
+      <h2>Насколько ты помнишь нас</h2>
+      <p class="lead">Пять вопросов. Отвечай честно.</p>
+    </div>
+    <div class="quiz" id="quiz-box" data-reveal></div>
+  </div>
+</section>
+
+<section class="sec sec--rose" id="games">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">06 · поиграем</p>
+      <h2>Собери нас</h2>
+      <p class="lead">Пазл из нашей первой фотки и «найди пару».</p>
+    </div>
+    <div class="games">
+      <div class="game" data-reveal>
+        <h3 class="game__title">Пятнашки</h3>
+        <p class="game__hint">Кликай по плитке рядом с пустой, чтобы собрать фото.</p>
+        <div class="puzzle-wrap" id="puzzle-wrap">
+          <div class="puzzle" id="puzzle"></div>
+          <div class="puzzle__ghost" id="puzzle-ghost"></div>
+          <div class="puzzle__done" id="puzzle-done">собрала ♥</div>
+        </div>
+        <div class="game__row">
+          <button class="btn btn--sm" id="puzzle-shuffle" type="button">перемешать</button>
+          <button class="btn btn--sm" id="puzzle-hint" type="button">подсказка</button>
+        </div>
+      </div>
+      <div class="game" data-reveal>
+        <h3 class="game__title">Найди пару</h3>
+        <p class="game__hint">Шесть пар наших фото. Открывай по две.</p>
+        <div class="memory" id="memory"></div>
+        <div class="game__row">
+          <button class="btn btn--sm" id="memory-restart" type="button">заново</button>
+          <span class="game__score" id="memory-score">найдено 0 / 6</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec final" id="final">
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow" data-reveal>11 декабря 2026</p>
+    <h2 class="final__title" data-reveal>Полгода<br>с тобой</h2>
+    <p class="final__text" data-reveal>
+      Спасибо за эти 183 дня. За море, палатки, гендер-пати, пингвина в наушниках
+      и за все фотки, которых ещё нет. Я тебя очень люблю.
+    </p>
+    <p class="final__sign" data-reveal>— Никита</p>
+    <button class="btn" id="final-btn" type="button" data-reveal>ещё раз</button>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>сделано с любовью · 2026</p>
+</footer>
+
+<div class="lb" id="lb" hidden>
+  <button class="lb__close" id="lb-close" type="button" aria-label="закрыть">×</button>
+  <img id="lb-img" src="" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
